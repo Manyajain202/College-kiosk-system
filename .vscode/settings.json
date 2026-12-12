@@ -1,0 +1,23 @@
+{
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.dart_tool": true,
+    "**/build": true,
+    "**/dist": true
+  },
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/.dart_tool/**": true,
+    "**/build/**": true,
+    "**/dist/**": true
+  },
+  "dart.analysisExcludedFolders": [
+    "node_modules",
+    "backend",
+    "dist",
+    "src",
+    "public"
+  ],
+  "typescript.validate.enable": false,
+  "javascript.validate.enable": false
+}

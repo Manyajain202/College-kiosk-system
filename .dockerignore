@@ -1,0 +1,8 @@
+node_modules
+backend/node_modules
+backend/.kiosk_auth
+backend/.wwebjs_auth
+backend/.wwebjs_cache
+android
+flutter_app
+.git

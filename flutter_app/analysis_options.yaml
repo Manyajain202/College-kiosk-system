@@ -1,0 +1,20 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "build/**"
+    
+    - ".dart_tool/**"
+  errors:
+    todo: ignore
+    avoid_print: ignore
+    use_build_context_synchronously: ignore
+    deprecated_member_use: ignore
+    unused_import: ignore
+
+linter:
+  rules:
+    prefer_const_constructors: false
+    prefer_const_literals_to_create_immutables: false
+    use_key_in_widget_constructors: false

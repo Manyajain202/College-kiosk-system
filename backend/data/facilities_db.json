@@ -1,0 +1,80 @@
+[
+  {
+    "id": "FACIL-01",
+    "name": "Third floor Staff room",
+    "category": "Staff Room",
+    "floor": "3rd Floor",
+    "room": "3 floor",
+    "wing": "BCA & Academic Block",
+    "inCharge": "BCA department",
+    "phone": "080-26610174",
+    "contactPhone": "080-26610174",
+    "email": "bmsccm26@gmail.com",
+    "description": ""
+  },
+  {
+    "id": "FACIL-02",
+    "name": "Computer Lab 1",
+    "category": "Computer Lab",
+    "floor": "1st Floor",
+    "room": "Lab 101",
+    "wing": "BCA Block",
+    "inCharge": "Lab Administrator (BCA Dept)",
+    "phone": "080-26610174",
+    "contactPhone": "080-26610174",
+    "email": "bmsccm26@gmail.com",
+    "description": ""
+  },
+  {
+    "id": "FACIL-03",
+    "name": "Computer Lab",
+    "category": "Computer Lab",
+    "floor": "Ground Floor",
+    "room": "Ground Floor",
+    "wing": "BCA Block",
+    "inCharge": "BCA",
+    "phone": "080-26610174",
+    "contactPhone": "080-26610174",
+    "email": "bmsccm26@gmail.com",
+    "description": ""
+  },
+  {
+    "id": "FACIL-04",
+    "name": "Second Floor Staff room",
+    "category": "Academic Wing",
+    "floor": "2nd Floor",
+    "room": "2nd Floor",
+    "wing": "Bcom",
+    "inCharge": "Bcom",
+    "phone": "080-26610174",
+    "contactPhone": "080-26610174",
+    "email": "bmsccm26@gmail.com",
+    "description": ""
+  },
+  {
+    "id": "FACIL-741614",
+    "name": "Library",
+    "category": "Library",
+    "floor": "4th Floor",
+    "room": "Floor",
+    "wing": "Academic Block",
+    "inCharge": "Library admin",
+    "phone": "080-26610174",
+    "contactPhone": "080-26610174",
+    "email": "bmsccm26@gmail.com",
+    "description": ""
+  },
+  {
+    "id": "FACIL-956776",
+    "name": "Ground Floor Staff Room",
+    "category": "Academic Wing",
+    "floor": "Ground Floor",
+    "room": "Ground Floor",
+    "wing": "BBA",
+    "inCharge": "BBA",
+    "phone": "080-26610174",
+    "contactPhone": "080-26610174",
+    "email": "bmsccm26@gmail.com",
+    "description": ""
+  }
+]

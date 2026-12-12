@@ -1,0 +1,29 @@
+# 1. Dependencies (Teammates npm install se khud download karenge)
+node_modules/
+backend/node_modules/
+
+# 2. Secret Keys, Passwords & Tokens (KABHI GitHub par mat daalna)
+.env
+backend/.env
+backend/credentials.json
+backend/gmail_token.json
+
+# 3. WhatsApp Web Session & Chromium Cache (Bahut heavy + device-specific)
+backend/.kiosk_auth/
+backend/.wwebjs_auth/
+backend/.wwebjs_cache/
+
+# 4. Auto-generated Database Backups & Logs
+backend/data/*_backup_*.json
+*.log
+
+# 5. Build Outputs & Compressed Archives
+dist/
+*.zip
+flutter_app/.dart_tool/
+flutter_app/build/
+flutter_app/.flutter-plugins-dependencies
+
+# 6. OS / Editor temp files
+.DS_Store
+Thumbs.db

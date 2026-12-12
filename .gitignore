@@ -1,0 +1,30 @@
+# Dependencies (install locally with npm install)
+node_modules/
+backend/node_modules/
+
+# Secrets, Environment Variables & Credentials (NEVER push to GitHub)
+.env
+backend/.env
+backend/credentials.json
+backend/gmail_token.json
+
+# WhatsApp Web Auth Sessions & Browser Cache
+backend/.kiosk_auth/
+backend/.wwebjs_auth/
+backend/.wwebjs_cache/
+
+# Auto-generated Database Backups & Logs
+backend/data/*_backup_*.json
+*.log
+
+# Build Outputs & Archives
+dist/
+*.zip
+FULL_CODE_FILES/
+flutter_app/.dart_tool/
+flutter_app/build/
+flutter_app/.flutter-plugins-dependencies
+
+# OS / System Files
+.DS_Store
+Thumbs.db

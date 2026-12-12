@@ -1,0 +1,30 @@
+{
+  "name": "BMS COLLEGE OF COMMERCE AND MANAGEMENT",
+  "shortName": "BMSCCM",
+  "tagline": "Empowering Future Leaders through Excellence",
+  "established": "1950s",
+  "accreditation": "Affiliated to Bengaluru City University • Managed by BMS Educational Trust (BMSET)",
+  "campusAddress": "No-97, Kavi Lakshmisha Rd, Opp to Jain College, Parvathipuram, Vishweshwarapura, Basavanagudi, Bengaluru 560004",
+  "address": "No-97, Kavi Lakshmisha Rd, Opp to Jain College, Parvathipuram, Vishweshwarapura, Basavanagudi, Bengaluru 560004",
+  "receptionDesk": "Main Administrative Atrium, Ground Floor",
+  "emergencyPhone": "080-26610174",
+  "generalPhone": "080-26610174",
+  "phone": "080-26610174",
+  "email": "principal.bmsccm@gmail.com",
+  "principalEmail": "principal@bmsccm.ac.in",
+  "website": "www.bmsccm.ac.in",
+  "websiteUrl": "https://www.bmsccm.ac.in/",
+  "principal": "Dr. Pankaj Choudhary",
+  "logoUrl": "/bms_logo.png",
+  "announcements": [
+    "🎓 Welcome to BMS College of Commerce and Management (BMSCCM) Entrance Kiosk!",
+    "📋 Admissions active for B.Com, BBA, and BCA programs (Affiliated to Bengaluru City University).",
+    "⏰ Faculty Consultation & Visiting Hours: 10:00 AM – 04:00 PM (Mon to Fri).",
+    "📢 All parents, students, and guests must obtain a digital kiosk pass at this entrance."
+  ],
+  "updatedAt": "2026-11-14T13:13:25.664Z",
+  "adminCredentials": {
+    "username": "admin",
+    "password": "password123"
+  }
+}

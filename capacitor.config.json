@@ -1,0 +1,9 @@
+{
+  "appId": "com.bmsccm.bmsdesk",
+  "appName": "BMS Desk",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
